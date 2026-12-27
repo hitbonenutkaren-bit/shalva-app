@@ -662,9 +662,9 @@ function howNext() {
     <div style="padding:12px 22px 0;display:flex;justify-content:space-between;align-items:flex-start">
       <div>
         <div style="font-size:13px;color:var(--dim);font-weight:500" id="timeGreeting">Good morning</div>
-        <div style="font-size:22px;font-weight:800;margin-top:1px"><span id="hname">Michelle</span> 🌸</div>
+        <div style="font-size:22px;font-weight:800;margin-top:1px"><span id="hname">dear</span> 🌸</div>
       </div>
-      <div class="week-chip" id="wchip">Week 28</div>
+      <div class="week-chip" id="wchip">Your week</div>
     </div>
 
     <!-- ── DAILY MISSION ── -->
@@ -712,9 +712,9 @@ function howNext() {
       <!-- Status label -->
       <div id="statusBadge" style="display:flex;align-items:center;gap:6px;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.3);color:#34d399;padding:6px 18px;border-radius:20px;font-size:13px;font-weight:700;transition:all .5s">
         <span id="statusDot" style="font-size:8px">●</span>
-        <span id="statusLabel">Everything in balance 🌿</span>
+        <span id="statusLabel">No measurement yet</span>
       </div>
-      <div style="font-size:11px;color:var(--dim);margin-top:6px" id="statusTxt">Shalva is watching over you — all is well</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:6px" id="statusTxt">Measure your pulse to see how you are now</div>
     </div>
 
     <!-- Hidden technical values — still updated by detection engine -->
@@ -783,12 +783,6 @@ function howNext() {
         </div>
 
       </div>
-    </div>
-
-    <!-- Demo button (dev mode) -->
-    <div style="padding:0 22px 6px;display:flex;gap:8px">
-      <button id="simBtn" class="btn-demo" style="flex:1;font-size:12px;padding:10px" onclick="toggleSim()">⚡ Demo — early detection</button>
-      <button style="padding:10px 12px;border-radius:12px;border:1px solid var(--s3);background:var(--s1);color:var(--dim);font-size:12px;cursor:pointer" onclick="resetSim()">↺</button>
     </div>
 
     <!-- Pro action row -->
@@ -989,22 +983,14 @@ function howNext() {
   <!-- Celebration animation -->
   <div style="font-size:72px;margin-bottom:6px;animation:fl 3s ease-in-out infinite">🌸</div>
   <div style="font-size:11px;font-weight:700;color:var(--purple2);letter-spacing:2px;text-transform:uppercase;margin-bottom:10px">Exercise complete</div>
-  <div class="done-t">Well done, <span id="dname">Michelle</span>!</div>
+  <div class="done-t">Well done, <span id="dname">dear</span>!</div>
   <div class="done-s">Your body is returning to balance — right now.<br>You are strong, calm, and full of peace. 💜</div>
 
   <!-- Live stats from the engine -->
   <div class="done-stats">
     <div class="dstat">
-      <div class="dv" id="donehr" style="color:var(--teal)">74</div>
-      <div class="dl">Pulse now</div>
-    </div>
-    <div class="dstat">
-      <div class="dv" id="donetime" style="color:var(--purple2)">4:00</div>
+      <div class="dv" id="donetime" style="color:var(--purple2)">—</div>
       <div class="dl">Duration</div>
-    </div>
-    <div class="dstat">
-      <div class="dv" id="donehrv" style="color:var(--green)">↑</div>
-      <div class="dl">HRV gain</div>
     </div>
   </div>
 
@@ -1090,19 +1076,6 @@ function howNext() {
   <!-- Demo notice -->
   <div style="background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.25);border-radius:12px;padding:10px 14px;font-size:12px;color:#fbbf24;margin-bottom:12px;text-align:center">🌱 Demo — posts are shown for illustration only. The real community opens soon.</div>
 
-  <!-- Live count banner -->
-  <div style="background:linear-gradient(135deg,rgba(155,114,245,.1),rgba(244,168,200,.08));border:1px solid rgba(155,114,245,.2);border-radius:16px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
-    <div>
-      <div style="font-size:22px;font-weight:900;color:var(--purple2)">247</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:1px">active women · demo</div>
-    </div>
-    <div style="text-align:left">
-      <div style="font-size:22px;font-weight:900;color:var(--pink)">31</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:1px">in your week · demo</div>
-    </div>
-    <div style="font-size:36px">🌸</div>
-  </div>
-
   <!-- Compose button -->
   <div onclick="document.getElementById('composeBox').style.display=document.getElementById('composeBox').style.display==='none'?'block':'none'"
     style="background:rgba(155,114,245,.08);border:1px dashed rgba(155,114,245,.3);border-radius:14px;padding:13px 16px;display:flex;align-items:center;gap:10px;cursor:pointer;margin-bottom:14px;transition:all .2s"
@@ -1142,22 +1115,7 @@ function howNext() {
 <div class="sc" id="s9" style="justify-content:flex-start;padding:52px 22px 80px;overflow-y:auto">
   <div class="mood-hdr">
     <h2>📊 Mood tracking</h2>
-    <p>How are you feeling today, <span id="mname">Michelle</span>?</p>
-  </div>
-
-  <!-- Weekly streak -->
-  <div class="streak-card">
-    <div style="display:flex;justify-content:center;gap:6px;margin-bottom:10px">
-      <div style="text-align:center" id="streakDay0"><div style="width:32px;height:32px;border-radius:50%;background:rgba(155,114,245,.15);border:1px solid rgba(155,114,245,.2);display:flex;align-items:center;justify-content:center;font-size:14px;margin:0 auto 3px">😌</div><div style="font-size:9px;color:var(--dim)">Su</div></div>
-      <div style="text-align:center"><div style="width:32px;height:32px;border-radius:50%;background:rgba(155,114,245,.15);border:1px solid rgba(155,114,245,.2);display:flex;align-items:center;justify-content:center;font-size:14px;margin:0 auto 3px">🙂</div><div style="font-size:9px;color:var(--dim)">Mo</div></div>
-      <div style="text-align:center"><div style="width:32px;height:32px;border-radius:50%;background:rgba(155,114,245,.15);border:1px solid rgba(155,114,245,.2);display:flex;align-items:center;justify-content:center;font-size:14px;margin:0 auto 3px">😴</div><div style="font-size:9px;color:var(--dim)">Tu</div></div>
-      <div style="text-align:center"><div style="width:32px;height:32px;border-radius:50%;background:rgba(155,114,245,.15);border:1px solid rgba(155,114,245,.2);display:flex;align-items:center;justify-content:center;font-size:14px;margin:0 auto 3px">🌸</div><div style="font-size:9px;color:var(--dim)">We</div></div>
-      <div style="text-align:center"><div style="width:32px;height:32px;border-radius:50%;background:rgba(155,114,245,.15);border:1px solid rgba(155,114,245,.2);display:flex;align-items:center;justify-content:center;font-size:14px;margin:0 auto 3px">😌</div><div style="font-size:9px;color:var(--dim)">Th</div></div>
-      <div style="text-align:center"><div style="width:32px;height:32px;border-radius:50%;background:rgba(155,114,245,.15);border:1px solid rgba(155,114,245,.2);display:flex;align-items:center;justify-content:center;font-size:14px;margin:0 auto 3px">🙂</div><div style="font-size:9px;color:var(--dim)">Fr</div></div>
-      <div style="text-align:center"><div style="width:32px;height:32px;border-radius:50%;background:rgba(52,211,153,.15);border:1px solid rgba(52,211,153,.3);display:flex;align-items:center;justify-content:center;font-size:14px;margin:0 auto 3px">✨</div><div style="font-size:9px;color:var(--green)">Today</div></div>
-    </div>
-    <div class="streak-num">7</div>
-    <div class="streak-lbl">days in a row of daily check-ins 🌟</div>
+    <p>How are you feeling today, <span id="mname">dear</span>?</p>
   </div>
 
   <div class="mood-q">
@@ -1210,11 +1168,7 @@ function howNext() {
       <h2>✨ Pregnancy Galaxy</h2>
       <div style="font-size:11px;color:#7c6f9a;margin-top:2px">40 weeks — your journey</div>
     </div>
-    <div class="week-badge" id="galaxyWeekBadge">Week 28</div>
-  </div>
-  <div class="others-strip">
-    <div class="others-dots" id="othersDots"></div>
-    <div class="others-txt"><b id="othersCount">31</b> other women are with you in this week tonight · demo</div>
+    <div class="week-badge" id="galaxyWeekBadge">Your week</div>
   </div>
   <canvas id="galaxyCanvas"></canvas>
   <div class="galaxy-info">
@@ -1481,30 +1435,8 @@ function howNext() {
   <!-- Header -->
   <div style="padding:52px 22px 0;text-align:center;width:100%">
     <div id="s13Moon" style="font-size:60px;margin-bottom:8px;animation:fl 6s ease-in-out infinite">🌙</div>
-    <div style="font-size:24px;font-weight:900;background:linear-gradient(135deg,#c4a8ff,#7ef0da);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:4px">Good night, <span id="s13Name">Michelle</span></div>
+    <div style="font-size:24px;font-weight:900;background:linear-gradient(135deg,#c4a8ff,#7ef0da);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:4px">Good night, <span id="s13Name">dear</span></div>
     <div style="font-size:13px;color:var(--dim);line-height:1.7">You finished another amazing day.<br>Let's wrap up and let go.</div>
-  </div>
-
-  <!-- Daily score summary -->
-  <div style="margin:20px 22px 0;background:linear-gradient(135deg,rgba(155,114,245,.1),rgba(126,240,218,.06));border:1px solid rgba(155,114,245,.2);border-radius:20px;padding:20px">
-    <div style="font-size:11px;font-weight:700;color:var(--dim);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px">Your day in summary</div>
-    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;text-align:center">
-      <div>
-        <div style="font-size:28px;font-weight:900;color:var(--green)" id="s13AvgScore">32</div>
-        <div style="font-size:10px;color:var(--dim);margin-top:2px">Average<br>anxiety</div>
-      </div>
-      <div>
-        <div style="font-size:28px;font-weight:900;color:var(--purple2)" id="s13Breaths">3</div>
-        <div style="font-size:10px;color:var(--dim);margin-top:2px">Breathing<br>sessions</div>
-      </div>
-      <div>
-        <div style="font-size:28px;font-weight:900;color:var(--teal)" id="s13HRV">58</div>
-        <div style="font-size:10px;color:var(--dim);margin-top:2px">Average<br>HRV</div>
-      </div>
-    </div>
-    <div style="margin-top:14px;padding:10px 14px;background:rgba(52,211,153,.06);border-radius:12px;border:1px solid rgba(52,211,153,.15);font-size:12px;color:var(--green);text-align:center" id="s13Insight">
-      Your body was calm for 80% of the day 🌿
-    </div>
   </div>
 
   <!-- GAD-7 Mini (3 questions, gentle) -->
@@ -1654,81 +1586,10 @@ function howNext() {
     <div style="background:var(--s1);border:1px solid var(--s3);border-radius:16px;padding:16px;margin-bottom:14px">
       <div style="font-size:11px;font-weight:700;color:var(--dim);letter-spacing:1px;text-transform:uppercase;margin-bottom:10px">Patient details</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px">
-        <div><span style="color:var(--dim)">Name: </span><span id="drPatientName" style="font-weight:700">Michelle</span></div>
-        <div><span style="color:var(--dim)">Week: </span><span id="drWeek" style="font-weight:700;color:var(--purple2)">28</span></div>
+        <div><span style="color:var(--dim)">Name: </span><span id="drPatientName" style="font-weight:700">dear</span></div>
+        <div><span style="color:var(--dim)">Week: </span><span id="drWeek" style="font-weight:700;color:var(--purple2)">—</span></div>
         <div><span style="color:var(--dim)">Date: </span><span id="drDate" style="font-weight:700"></span></div>
         <div><span style="color:var(--dim)">App: </span><span style="font-weight:700;color:var(--purple2)">Shalva v2</span></div>
-      </div>
-    </div>
-
-    <!-- Demo notice for sample sections -->
-    <div style="background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.25);border-radius:12px;padding:10px 14px;font-size:11px;color:#fbbf24;margin-bottom:12px;text-align:center">🌱 Demo — the sections below show sample data to illustrate the report format. Your real data appears in the box above.</div>
-
-    <!-- Weekly anxiety summary -->
-    <div style="background:var(--s1);border:1px solid var(--s3);border-radius:16px;padding:16px;margin-bottom:14px">
-      <div style="font-size:11px;font-weight:700;color:var(--dim);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px">Anxiety metrics — past week (sample)</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
-        <div style="text-align:center;padding:12px;background:rgba(52,211,153,.06);border:1px solid rgba(52,211,153,.15);border-radius:12px">
-          <div style="font-size:24px;font-weight:900;color:var(--green)">28<span style="font-size:12px">/100</span></div>
-          <div style="font-size:10px;color:var(--dim);margin-top:2px">Average anxiety</div>
-          <div style="font-size:9px;color:var(--green);margin-top:2px">↓ 12% vs. previous week</div>
-        </div>
-        <div style="text-align:center;padding:12px;background:rgba(155,114,245,.06);border:1px solid rgba(155,114,245,.15);border-radius:12px">
-          <div style="font-size:24px;font-weight:900;color:var(--purple2)">62<span style="font-size:12px">ms</span></div>
-          <div style="font-size:10px;color:var(--dim);margin-top:2px">Average HRV</div>
-          <div style="font-size:9px;color:var(--green);margin-top:2px">↑ 8% improvement</div>
-        </div>
-        <div style="text-align:center;padding:12px;background:rgba(126,240,218,.06);border:1px solid rgba(126,240,218,.15);border-radius:12px">
-          <div style="font-size:24px;font-weight:900;color:var(--teal)">14</div>
-          <div style="font-size:10px;color:var(--dim);margin-top:2px">Breathing sessions</div>
-          <div style="font-size:9px;color:var(--teal);margin-top:2px">avg. 2/day</div>
-        </div>
-        <div style="text-align:center;padding:12px;background:rgba(251,191,36,.06);border:1px solid rgba(251,191,36,.15);border-radius:12px">
-          <div style="font-size:24px;font-weight:900;color:var(--yellow)">2</div>
-          <div style="font-size:10px;color:var(--dim);margin-top:2px">Peak events</div>
-          <div style="font-size:9px;color:var(--yellow);margin-top:2px">Managed immediately</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- GAD-7 summary -->
-    <div style="background:var(--s1);border:1px solid var(--s3);border-radius:16px;padding:16px;margin-bottom:14px">
-      <div style="font-size:11px;font-weight:700;color:var(--dim);letter-spacing:1px;text-transform:uppercase;margin-bottom:10px">Weekly stress index — sample</div>
-      <div style="display:flex;align-items:center;gap:16px">
-        <div style="font-size:36px;font-weight:900;color:var(--green)">5<span style="font-size:14px">/21</span></div>
-        <div>
-          <div style="font-size:13px;font-weight:700;color:var(--green)">Mild anxiety</div>
-          <div style="font-size:11px;color:var(--dim);line-height:1.6;margin-top:2px">Score 0-4: minimal · 5-9: mild · 10-14: moderate · 15+: severe</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Voice pattern note -->
-    <div style="background:var(--s1);border:1px solid var(--s3);border-radius:16px;padding:16px;margin-bottom:14px">
-      <div style="font-size:11px;font-weight:700;color:var(--dim);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px">Voice analysis (VAX)</div>
-      <div style="font-size:12px;color:var(--white);line-height:1.7">3 voice sessions completed this week. Analysis of tone, pace and tremor showed no unusual distress. Average voice score: <strong style="color:var(--green)">24/100</strong>.</div>
-    </div>
-
-    <!-- Mood trend -->
-    <div style="background:var(--s1);border:1px solid var(--s3);border-radius:16px;padding:16px;margin-bottom:20px">
-      <div style="font-size:11px;font-weight:700;color:var(--dim);letter-spacing:1px;text-transform:uppercase;margin-bottom:10px">Mood — weekly trend</div>
-      <div style="display:flex;gap:6px;align-items:flex-end;height:44px">
-        <div style="flex:1;border-radius:4px 4px 0 0;background:rgba(52,211,153,.6)" title="Su" style2="height:70%"></div>
-        <div style="flex:1;border-radius:4px 4px 0 0;background:rgba(52,211,153,.4);height:55%"></div>
-        <div style="flex:1;border-radius:4px 4px 0 0;background:rgba(251,191,36,.5);height:65%"></div>
-        <div style="flex:1;border-radius:4px 4px 0 0;background:rgba(52,211,153,.6);height:80%"></div>
-        <div style="flex:1;border-radius:4px 4px 0 0;background:rgba(52,211,153,.7);height:75%"></div>
-        <div style="flex:1;border-radius:4px 4px 0 0;background:rgba(52,211,153,.5);height:60%"></div>
-        <div style="flex:1;border-radius:4px 4px 0 0;background:var(--green);height:85%"></div>
-      </div>
-      <div style="display:flex;gap:6px;margin-top:4px">
-        <div style="flex:1;font-size:9px;color:var(--dim);text-align:center">Su</div>
-        <div style="flex:1;font-size:9px;color:var(--dim);text-align:center">Mo</div>
-        <div style="flex:1;font-size:9px;color:var(--dim);text-align:center">Tu</div>
-        <div style="flex:1;font-size:9px;color:var(--dim);text-align:center">We</div>
-        <div style="flex:1;font-size:9px;color:var(--dim);text-align:center">Th</div>
-        <div style="flex:1;font-size:9px;color:var(--dim);text-align:center">Fr</div>
-        <div style="flex:1;font-size:9px;color:var(--dim);text-align:center">Today</div>
       </div>
     </div>
 
@@ -1882,7 +1743,7 @@ if (st) for(let i=0;i<50;i++){
 }
 
 // State
-let userName='Michelle', selWeek='', selLevel=0, termsOn=false;
+let userName='dear', selWeek='', selLevel=0, termsOn=false;
 
 // Nav
 function go(id){
@@ -2086,10 +1947,10 @@ function updateStatus(score, ticks) {
   let bg, border, color, lbl, stxt;
   if (score < 30) {
     bg='rgba(52,211,153,.1)'; border='rgba(52,211,153,.3)'; color='#34d399';
-    lbl='Everything in balance'; stxt='All signs are normal';
+    lbl='Close to your baseline'; stxt='Based on your last measurement';
   } else if (score < 55) {
     bg='rgba(251,191,36,.1)'; border='rgba(251,191,36,.3)'; color='#fbbf24';
-    lbl='Heightened attention'; stxt='A slight change — Shalva is with you';
+    lbl='Heightened attention'; stxt='A slight change in your last measurement';
   } else if (score < ALERT_THRESHOLD) {
     bg='rgba(251,146,60,.1)'; border='rgba(251,146,60,.4)'; color='#fb923c';
     lbl='Heightened attention ✦'; stxt='Your body is speaking — breathing together in ' + (ALERT_TICKS - ticks) + 's';
@@ -2158,37 +2019,25 @@ function drawSpark(score) {
   spCtx.fill();
 }
 
+// ── Real measurement only: nothing is shown until she measures ──
+let lastBioTime = 0;
+function hasMeasurement() { return lastBioTime && Date.now() - lastBioTime < 10*60*1000; }
+function showNoMeasurement() {
+  updateMeter(0); updateStatus(0, 0); highTicks = 0; nudgeTicks = 0;
+  const l = document.getElementById('statusLabel'), t = document.getElementById('statusTxt');
+  if (l) l.textContent = lastBioTime ? 'Time for a new measurement' : 'No measurement yet';
+  if (t) t.textContent = 'Measure your pulse to see how you are now';
+  const now = new Date(), clk = document.getElementById('clk');
+  if (clk) clk.textContent = now.getHours() + ':' + String(now.getMinutes()).padStart(2,'0');
+}
+
 // ── Main detection tick (every 1 second) ──
 function detectionTick() {
   const _scr = document.querySelector('.sc.on');
   if (!_scr || !['s3','s7','s8','s9','s10','s11','s12','s13'].includes(_scr.id)) return;
 
   if (alertFired) return;
-
-  // Simulate anxiety progression
-  if (simRunning) {
-    anxProgress = Math.min(1, anxProgress + 0.018);
-  } else {
-    anxProgress = Math.max(0, anxProgress - 0.01);
-  }
-
-  // Drift signals toward anxiety or back to baseline
-  const target = {
-    hr:  BASE.hr  * (1 + anxProgress * 0.35),
-    hrv: BASE.hrv * (1 - anxProgress * 0.45),
-    br:  BASE.br  * (1 + anxProgress * 0.70),
-    gsr: BASE.gsr * (1 + anxProgress * 1.20),
-  };
-  const speed = 0.12;
-  SIG.hr  += (target.hr  - SIG.hr)  * speed + jitter(0, 0.8);
-  SIG.hrv += (target.hrv - SIG.hrv) * speed + jitter(0, 0.6);
-  SIG.br  += (target.br  - SIG.br)  * speed + jitter(0, 0.3);
-  SIG.gsr += (target.gsr - SIG.gsr) * speed + jitter(0, 0.02);
-
-  SIG.hr  = Math.max(55, Math.min(140, SIG.hr));
-  SIG.hrv = Math.max(8,  Math.min(80,  SIG.hrv));
-  SIG.br  = Math.max(8,  Math.min(40,  SIG.br));
-  SIG.gsr = Math.max(0.4,Math.min(5,   SIG.gsr));
+  if (!hasMeasurement()) { showNoMeasurement(); return; }
 
   const score = (typeof getUnifiedScore === "function") ? getUnifiedScore() : calcRisk();
 
@@ -2230,35 +2079,26 @@ function detectionTick() {
     alertFired = true; simRunning = false;
     hideNudge();
     const btn = document.getElementById('simBtn');
-    if (btn) btn.textContent = '\u26a1 \u05d4\u05d3\u05d2\u05de\u05d4 \u2014 \u05e8\u05d2\u05e2 \u05de\u05d0\u05ea\u05d2\u05e8';
+
     // Warm, calm language \u2014 no mention of anxiety
     const alertTxt = document.getElementById('vname-alert');
     const invTitle  = document.getElementById('inviteTitle');
     const invSub    = document.getElementById('inviteSub');
-    if (alertTxt) alertTxt.textContent = `${userName}, \u05d0\u05e0\u05d9 \u05db\u05d0\u05df. \u05d1\u05d5\u05d0\u05d9 \u05e0\u05d9\u05e7\u05d7 \u05e8\u05d2\u05e2 \u05e7\u05d8\u05df \u05e9\u05dc \u05e9\u05e7\u05d8 \u05d9\u05d7\u05d3.`;
-    if (invTitle)  invTitle.textContent  = `${userName}, \u05d1\u05d5\u05d0\u05d9 \u05e0\u05d9\u05e7\u05d7 \u05e8\u05d2\u05e2 \ud83c\udf38`;
-    if (invSub)    invSub.innerHTML      = `\u05e9\u05dc\u05d5\u05d5\u05d4 \u05db\u05d0\u05df \u05dc\u05e6\u05d9\u05d3\u05da.<br>\u05e0\u05e9\u05d9\u05de\u05d4 \u05d0\u05d7\u05ea \u05db\u05d1\u05e8 \u05e2\u05d5\u05d6\u05e8\u05ea \u2014 \u05d1\u05d5\u05d0\u05d9 \u05e0\u05e0\u05e1\u05d4 \u05d9\u05d7\u05d3.`;
+    if (alertTxt) alertTxt.textContent = `${userName}, I am here. Let us take a small quiet moment together.`;
+    if (invTitle)  invTitle.textContent  = `${userName}, let us take a moment 🌸`;
+    if (invSub)    invSub.innerHTML      = `Shalva is here with you.<br>Even one breath can help. Let us try together.`;
     setTimeout(() => {
       go('s4');
       startCountdown();
-      setTimeout(() => VOICE.speak(`${userName}, \u05d0\u05e0\u05d9 \u05db\u05d0\u05df. \u05d1\u05d5\u05d0\u05d9 \u05e0\u05d9\u05e7\u05d7 \u05e0\u05e9\u05d9\u05de\u05d4 \u05e2\u05de\u05d5\u05e7\u05d4 \u05d9\u05d7\u05d3 \u2014 \u05d0\u05ea \u05d5${babyWord()} \u05e9\u05dc\u05da \u05d1\u05e1\u05d3\u05e8 \u05d2\u05de\u05d5\u05e8.`), 500);
+      setTimeout(() => VOICE.speak(`${userName}, I am here. Let us take a deep breath together.`), 500);
     }, 600);
   }
 }
 
-function toggleSim() {
-  simRunning = !simRunning; alertFired = false; highTicks = 0;
-  const btn = document.getElementById('simBtn');
-  if (btn) btn.textContent = simRunning ? '\u23f9 \u05e2\u05e6\u05e8\u05d9 \u05d4\u05d3\u05d2\u05de\u05d4' : '\u26a1 \u05d4\u05d3\u05d2\u05de\u05d4 \u2014 \u05e8\u05d2\u05e2 \u05de\u05d0\u05ea\u05d2\u05e8';
-}
-
 function resetSim() {
-  simRunning = false; alertFired = false; highTicks = 0; anxProgress = 0;
+  alertFired = false; highTicks = 0; lastBioTime = 0;
   SIG.hr = BASE.hr; SIG.hrv = BASE.hrv; SIG.br = BASE.br; SIG.gsr = BASE.gsr;
-  sparkData.fill(0);
-  updateMeter(0); updateStatus(0, 0); drawSpark(0);
-  const btn = document.getElementById('simBtn');
-  if (btn) btn.textContent = '\u26a1 \u05d4\u05d3\u05d2\u05de\u05d4 \u2014 \u05e8\u05d2\u05e2 \u05de\u05d0\u05ea\u05d2\u05e8';
+  sparkData.fill(0); drawSpark(0); showNoMeasurement();
 }
 
 setInterval(detectionTick, 1000);
@@ -2275,9 +2115,9 @@ async function startM(){
     actx.createMediaStreamSource(stream).connect(analyser);
     micOn=true;
     document.getElementById('micBtn').classList.add('on');
-    document.getElementById('ms').textContent='\u{1F534} \u05de\u05d0\u05d6\u05d9\u05e0\u05d4...';
+    document.getElementById('ms').textContent='🔴 Listening...';
     mloop();
-  }catch(e){document.getElementById('ms').textContent='\u05e0\u05d3\u05e8\u05e9\u05ea \u05d4\u05e8\u05e9\u05d0\u05d4';}
+  }catch(e){document.getElementById('ms').textContent='Microphone permission is needed';}
 }
 function stopM(){
   if(stream)stream.getTracks().forEach(t=>t.stop());
@@ -2285,7 +2125,7 @@ function stopM(){
   if(actx)actx.close();
   micOn=false;
   document.getElementById('micBtn').classList.remove('on');
-  document.getElementById('ms').textContent='\u05dc\u05d7\u05e6\u05d9 \u05dc\u05d4\u05e4\u05e2\u05d9\u05dc';
+  document.getElementById('ms').textContent='Tap to start';
 }
 function mloop(){
   if(!micOn)return;afr=requestAnimationFrame(mloop);
@@ -2304,7 +2144,7 @@ function mloop(){
   setVCard('ve',db+' dB',Math.min(1,rms*10),['var(--green)','var(--orange)']);
   setVCard('vj',jitter2>.05?Math.round(jitter2*100)+'%':'\u2014',Math.min(1,jitter2*10),['var(--yellow)','var(--red)']);
   setVCard('vr',Math.round(sr*100)+'%',sr,['var(--purple2)','var(--orange)']);
-  document.getElementById('ms').textContent = '\ud83d\udd34 \u05de\u05d0\u05d6\u05d9\u05e0\u05d4...';
+  document.getElementById('ms').textContent = '🔴 Listening...';
   // Feeds the shared signal engine — same data across the whole app
   if (typeof VAX !== 'undefined' && pitch > 80) {
     const pScore = Math.max(0, Math.min(40, (pitch - 220) / 70 * 40));
@@ -3119,7 +2959,7 @@ function initAdvisor() {
   if (!cont) return;
   cont.innerHTML = '';
   // Welcome message
-  const greeting = `Hello${userName && userName !== 'Michelle' ? (' ' + userName) : ''}! 💜 I am here to answer any question about your pregnancy — ask freely.\n\nGood to know: Shalva is a natural app for support and calm — it is not a substitute for your doctor or midwife. For any medical question, please contact your care team 🌸`;
+  const greeting = `Hello${userName && userName !== 'dear' ? (' ' + userName) : ''}! 💜 I am here to answer any question about your pregnancy — ask freely.\n\nGood to know: Shalva is a natural app for support and calm — it is not a substitute for your doctor or midwife. For any medical question, please contact your care team 🌸`;
   addAdvisorMsg(greeting);
 }
 
@@ -3242,7 +3082,7 @@ function resolveAdvisorReply(q) {
 The gain is not linear — less in the first trimester, more in the second and third.
 💜 Your doctor will guide you according to your personal needs.`;
   }
-  return `Thank you for your question${userName && userName !== 'Michelle' ? (', ' + userName) : ''}! 💜
+  return `Thank you for your question${userName && userName !== 'dear' ? (', ' + userName) : ''}! 💜
 
 This is an important question worth discussing with your doctor or midwife, who knows your medical history.
 
@@ -3566,6 +3406,7 @@ function showBioResults(hr,hrv,br,src){
     else note='💜 Readings are normal';
     document.getElementById('bioAnxNote').textContent=note;
   }
+  lastBioTime=Date.now(); alertFired=false; highTicks=0; nudgeShown=false; nudgeTicks=0;
   // Push to live SIG — the measurement feeds the central engine
   if(hr){SIG.hr=hr;}
   if(hrv){SIG.hrv=hrv;}
@@ -4305,7 +4146,7 @@ function openDoctorReport() {
   const m = document.getElementById('doctorModal');
   if (!m) return;
   const n = document.getElementById('drPatientName');
-  if (n) n.textContent = userName || 'Michelle';
+  if (n) n.textContent = userName || 'dear';
   const w = document.getElementById('drWeek');
   if (w) w.textContent = selWeek ? selWeek.replace('Week ', '') : '—';
   const d = document.getElementById('drDate');
